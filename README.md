@@ -5,11 +5,8 @@
 <p align="center">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_UNESCO_2021.svg" height="55" alt="UNESCO" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/University_College_London_logo.svg" height="55" alt="UCL" />
-  &nbsp;&nbsp;&nbsp;
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/World_Health_Organization_Logo.svg" height="55" alt="World Health Organization" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/adidas/000000" height="55" alt="Adidas" />
 </p>
 
 I'm at the beginning of my career, building practical experience across data, research and international affairs.
